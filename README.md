@@ -1,3 +1,5 @@
+> **📦 This skill has been merged into [vedic-astro-skills](https://github.com/CNWU16/vedic-astro-skills) — a unified toolkit with Core engine + Career + Love analysis. The latest version lives there.**
+
 # 💘 Vedic Love Skill
 
 > An AI-powered Vedic astrology love & relationship timing analysis engine. Feed it a Jagannatha Hora birth chart → get a personalized love timeline and partner profile.
